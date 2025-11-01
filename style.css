@@ -1,0 +1,215 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.calendar-container {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  padding: 20px;
+}
+
+.day-cell {
+  background: white;
+  border-radius: 8px;
+  min-height: 120px;
+  padding: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  position: relative;
+}
+
+.day-cell.today {
+  border: 2px solid #3b82f6;
+  box-shadow: 0 0 0 2px #3b82f633;
+}
+
+.day-cell:hover {
+  background: #f1f5ff;
+}
+
+.event {
+  background: #3b82f6;
+  color: white;
+  padding: 2px 6px;
+  margin-top: 4px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.modal {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #f0f4ff 0%, #e0e7ff 100%);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: linear-gradient(90deg, #6366f1 0%, #3b82f6 100%);
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 1rem 1rem 1rem;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.08);
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 16px;
+}
+
+.calendar-container {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  padding: 28px 24px 24px 24px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(99, 102, 241, 0.08);
+  max-width: 900px;
+  margin: 0 auto 2rem auto;
+}
+
+.day-cell {
+  background: linear-gradient(135deg, #f1f5ff 0%, #e0e7ff 100%);
+  border-radius: 10px;
+  min-height: 110px;
+  padding: 10px 8px 8px 8px;
+  box-shadow: 0 1px 4px rgba(99, 102, 241, 0.07);
+  cursor: pointer;
+  position: relative;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.day-cell.today {
+  border: 2px solid #6366f1;
+  box-shadow: 0 0 0 2px #6366f133;
+  background: linear-gradient(135deg, #e0e7ff 0%, #c7d2fe 100%);
+}
+
+.day-cell:hover {
+  background: #dbeafe;
+  box-shadow: 0 2px 8px #6366f133;
+}
+
+.event {
+  background: linear-gradient(90deg, #6366f1 0%, #3b82f6 100%);
+  color: white;
+  padding: 3px 8px;
+  margin-top: 6px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  box-shadow: 0 1px 4px #6366f133;
+}
+
+.modal {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(59, 130, 246, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.hidden {
+  display: none;
+}
+
+.modal-content {
+  background: linear-gradient(135deg, #fff 60%, #e0e7ff 100%);
+  padding: 28px 24px 20px 24px;
+  border-radius: 14px;
+  width: 320px;
+  box-shadow: 0 4px 24px #6366f133;
+}
+
+.modal-content h2 {
+  color: #3b82f6;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.modal-content input,
+.modal-content textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #c7d2fe;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: #f8fafc;
+  transition: border 0.2s;
+}
+.modal-content input:focus,
+.modal-content textarea:focus {
+  border: 1.5px solid #6366f1;
+  outline: none;
+}
+
+.modal-buttons {
+  margin-top: 10px;
+  text-align: right;
+}
+
+button {
+  padding: 7px 16px;
+  margin-left: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  background: linear-gradient(90deg, #6366f1 0%, #3b82f6 100%);
+  color: #fff;
+  box-shadow: 0 1px 4px #6366f133;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+button:hover {
+  background: linear-gradient(90deg, #3b82f6 0%, #6366f1 100%);
+  box-shadow: 0 2px 8px #6366f133;
+}
+
+#saveBtn {
+  background: linear-gradient(90deg, #22d3ee 0%, #6366f1 100%);
+  color: white;
+}
+#saveBtn:hover {
+  background: linear-gradient(90deg, #6366f1 0%, #22d3ee 100%);
+}
+
+#cancelBtn {
+  background: #cbd5e1;
+  color: #334155;
+}
+#cancelBtn:hover {
+  background: #94a3b8;
+  color: #1e293b;
+}
